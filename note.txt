@@ -1,0 +1,21 @@
+//adithyan999520_db_user
+
+//irtftqmXxJkRlDKw
+
+//mongodb://adithyan999520_db_user:irtftqmXxJkRlDKw@ac-atm8zvs-shard-00-00.w8mruzb.mongodb.net:27017,ac-atm8zvs-shard-00-01.w8mruzb.mongodb.net:27017,ac-atm8zvs-shard-00-02.w8mruzb.mongodb.net:27017/?ssl=true&replicaSet=atlas-1f26fi-shard-0&authSource=admin
+
+
+Environment variables are dynamic, named key-value pairs stored outside the source code that configure how software and operating systems run
+
+Dotenv is a lightweight library and utility tool that loads environment variables from a .env file into your application's environment (such as process.env in Node.js)
+
+
+Middleware is a function that runs between the client request and the server response.
+
+It is used to process requests, check data, authenticate users, handle errors, etc.
+
+1. Application-level Middleware
+2. Router-level Middleware
+3. Built-in Middleware
+4. Third-party Middleware
+5. Error-handling Middleware
